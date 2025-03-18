@@ -80,10 +80,7 @@ Tato dokumentace se zaměřuje na využití GitHub Actions pro kontinuální int
 - Deployment Voila! aplikace
 - Helm Charts a automatizace nasazení
 
-### 7. Monitorování a správa CI/CD pipeline
-- Optimalizace build a test procesů
-
-### 8. Závěr
+### 7. Závěr
 - Shrnutí klíčových bodů
 - Další směřování dokumentace
 - Kam směřovat dotazy a zpětnou vazbu
