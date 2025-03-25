@@ -44,14 +44,13 @@ Tato dokumentace se zaměřuje na využití GitHub Actions pro kontinuální int
 
 ---
 
-## Osnova dokumentace
-
+## Osnova
 ### 1. Úvod
 - Cíl dokumentace
 - Stručný popis GitHub Actions a CI
 - Přehled součástí dokumentace
 
-### 2. GitHub Actions a CI/CD pro Flow123d
+### 2. Automatizace procesu CI/CD pomocí GitHub Actions
 - Jak GitHub Actions funguje
 - Přehled CI/CD workflow
 - Definice jobů a runnerů
@@ -59,28 +58,44 @@ Tato dokumentace se zaměřuje na využití GitHub Actions pro kontinuální int
 
 ### 3. Tvorba a správa Docker image
 - Základní image a jeho rozšíření
-- Integrace nástrojů pro běh testů (VTK, další knihovny)
+- Jak integrovat nástroje pro běh testů (VTK, další knihovny)
 - Ukládání a verzování image
 - Publikace image do Docker Hub nebo GitHub Container Registry
 
-### 4. Automatizace testování v CI/CD
+
+
+### Osnova pro vývojáře
+#### 4. Automatizace testování v CI/CD
 - Konfigurace a spouštění integračních testů
 - Využití testovacích frameworků (GoogleTest)
 - Paralelizace testů
 - Debugging a troubleshooting CI/CD pipeline
 
-### 5. Reportování výsledků testů
+#### 5. Reportování výsledků testů
 - Rešerše dostupných nástrojů
 - Výběr a implementace nejvhodnějšího nástroje
 - Automatizované generování reportů
 - Integrace test reportů s GitHub Actions
 
-### 6. Nasazení aplikace na CERIT-SC
-- Instalace a konfigurace Kubernetes prostředí
-- Deployment Voila! aplikace
-- Helm Charts a automatizace nasazení
+### Osnova pro administrátory
+#### 6. Helm
+- Co to je
+- Jak to funguje
+- Využití Helm charts v projektech
 
-### 7. Závěr
+
+#### 7. Kubernetes
+- Co to je
+- Jak to funguje
+- Jednoduchá implementace s ukázkou pro Cerit-SC
+- Instalace a konfigurace Kubernetes prostředí
+
+#### 8. Automatizace Helm charts a Kubernetes
+- Co potřebuji pro vytvoření workflow v GitHub Actions
+- Implementace workflow pro nasazení na Cerit-SC s využitím Helm a Kubernetes
+- Deployment Voila! aplikace
+
+### 9. Závěr
 - Shrnutí klíčových bodů
 - Další směřování dokumentace
 - Kam směřovat dotazy a zpětnou vazbu
