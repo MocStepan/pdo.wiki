@@ -62,40 +62,37 @@ Tato dokumentace se zaměřuje na využití GitHub Actions pro kontinuální int
 - Ukládání a verzování image
 - Publikace image do Docker Hub nebo GitHub Container Registry
 
-
-
-### Osnova pro vývojáře
-#### 4. Automatizace testování v CI/CD
+### 4. Osnova pro vývojáře
+#### 1. Automatizace testování v CI/CD
 - Konfigurace a spouštění integračních testů
 - Využití testovacích frameworků (GoogleTest)
 - Paralelizace testů
 - Debugging a troubleshooting CI/CD pipeline
 
-#### 5. Reportování výsledků testů
+#### 2. Reportování výsledků testů
 - Rešerše dostupných nástrojů
 - Výběr a implementace nejvhodnějšího nástroje
 - Automatizované generování reportů
 - Integrace test reportů s GitHub Actions
 
-### Osnova pro administrátory
-#### 6. Helm
+### 5. Osnova pro administrátory
+#### 1. Helm
 - Co to je
 - Jak to funguje
 - Využití Helm charts v projektech
 
-
-#### 7. Kubernetes
+#### 2.. Kubernetes
 - Co to je
 - Jak to funguje
 - Jednoduchá implementace s ukázkou pro Cerit-SC
 - Instalace a konfigurace Kubernetes prostředí
 
-#### 8. Automatizace Helm charts a Kubernetes
+#### 3. Automatizace Helm charts a Kubernetes
 - Co potřebuji pro vytvoření workflow v GitHub Actions
 - Implementace workflow pro nasazení na Cerit-SC s využitím Helm a Kubernetes
 - Deployment Voila! aplikace
 
-### 9. Závěr
+### 6. Závěr
 - Shrnutí klíčových bodů
 - Další směřování dokumentace
 - Kam směřovat dotazy a zpětnou vazbu
