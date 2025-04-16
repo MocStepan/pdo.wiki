@@ -10,38 +10,40 @@ Níže najdete krok‑za‑krokem návod, jak si připravit prostředí pro CI w
 
 ## Postup
 
-### 1. **Zkopírujte si projekt z GitHubu**
+### 1. Zkopírujte si projekt z GitHubu
 
    ```bash
    git clone https://github.com/uzivatel/jmeno-repo.git
    ```
 
-### 2. **Otevřete projekt ve vašem editoru**
+### 2. Otevřete projekt ve vašem editoru
 
-  - **VS Code**
+  #### VS Code
 
     ```bash
     cd jmeno-repo
     code .
     ```
 
-  - **V terminálu (VIM)**
+  #### V terminálu (VIM)
 
     ```bash
     cd jmeno-repo
     vim .
     ```
+### 3. Příprava workflow souboru
 
-### 3. **Vytvořte složku .github v hlavním adresáři vašeho projektu**
+  1. **V kořenovém adresáři repozitáře** vytvořte složku `.github` (pokud ještě neexistuje).  
+  2. **Uvnitř `.github`** vytvořte podsložku `workflows`.  
+  3. **Do složky `workflows`** vytvořte soubor `ci.yaml` (nebo jiný název s příponou `.yml`/`.yaml`).
 
-  ![image](https://github.com/user-attachments/assets/0f6ac36d-dc75-4e50-a203-06b465e64c09)
+   ```
+   jmeno-repo/
+   └── .github/
+       └── workflows/
+           └── ci.yaml
+   ```
 
-### 4. **Do složky .github vytvořte složku workflows**
-
-  ![image](https://github.com/user-attachments/assets/f68baab9-19b6-414e-b7be-e54b8f9a8de5)
-
-### 5. **Vytvořte soubor pull-request.yaml do složky workflows**
-
-  ![Název obrázku](https://github.com/user-attachments/assets/9f38a058-db03-4ede-9ae2-d2044ae94caa)
+---
 
 6. **Pokračování: [Práce s YAML](Workflow-Guide)**
