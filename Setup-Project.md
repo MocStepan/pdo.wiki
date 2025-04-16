@@ -10,13 +10,13 @@ Níže najdete krok‑za‑krokem návod, jak si připravit prostředí pro CI w
 
 ## Postup
 
-1. **Zkopírujte si projekt z GitHubu**
+### 1. **Zkopírujte si projekt z GitHubu**
 
    ```bash
    git clone https://github.com/uzivatel/jmeno-repo.git
    ```
 
-2. **Otevřete projekt ve vašem editoru**
+### 2. **Otevřete projekt ve vašem editoru**
 
   - **VS Code**
 
@@ -32,18 +32,16 @@ Níže najdete krok‑za‑krokem návod, jak si připravit prostředí pro CI w
     vim .
     ```
 
-3. **Vytvořte složku .github v hlavním adresáři vašeho projektu**
+### 3. **Vytvořte složku .github v hlavním adresáři vašeho projektu**
 
   ![image](https://github.com/user-attachments/assets/0f6ac36d-dc75-4e50-a203-06b465e64c09)
 
-4. **Do složky .github vytvořte složku workflows**
+### 4. **Do složky .github vytvořte složku workflows**
 
   ![image](https://github.com/user-attachments/assets/f68baab9-19b6-414e-b7be-e54b8f9a8de5)
 
-5. **Vytvořte soubor pull-request.yaml do složky workflows**
+### 5. **Vytvořte soubor pull-request.yaml do složky workflows**
 
   ![Název obrázku](https://github.com/user-attachments/assets/9f38a058-db03-4ede-9ae2-d2044ae94caa)
 
-6. **Závěr**
-- projekt je připravený pro implementaci CI na platformu GitHub Actions
-- **Pokračování: [Práce s YAML](Workflow-Guide)**
+6. **Pokračování: [Práce s YAML](Workflow-Guide)**
