@@ -4,3 +4,6 @@
   - [Práce s YAML](Workflow-Guide)
   - [Automatizace integračních testů](Integration-Tests)
   - [Automatizace reportování testů](Test-Reporter)
+- **Cerit-SC**
+  - [Příprava projektu pro Helm](Setup-Helm)
+  - [Automatizace nasazení](Helm-Automatization)
