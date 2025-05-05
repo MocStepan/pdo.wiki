@@ -1,5 +1,5 @@
 - [Home](Home)
-- **Příprava konfiguračního souboru**
+- **Příprava**
   - [Příprava projektu](Setup-Project)
   - [Práce s YAML](Workflow-Guide)
 - **CI/CD**
