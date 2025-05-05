@@ -85,3 +85,7 @@ Přidej krok pro nahrání JUnit XML reportu z libovolné cesty:
                 name: junit-report
                 path: reports/test-results.xml
                 reporter: junit
+
+---
+
+### **Pokračování: [Příprava projektu pro Helm](Setup-Helm)**
