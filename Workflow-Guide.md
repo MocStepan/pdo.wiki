@@ -177,4 +177,4 @@ jobs:
 
 ---
 
-## 7. **Pokračování: [Práce s YAML](Workflow-Guide)**
+## **Pokračování: [Automatizace integračních testů](Integration-Tests)**
