@@ -6,44 +6,44 @@ Níže najdete krok‑za‑krokem návod, jak si připravit prostředí pro CI w
 - **IntelliJ IDEA**  
 - **vim**, **nano** či jiný terminálový editor
 
+**Je potřeba mít vytvořený repozitář na GitHubu**
+
 ---
 
 ## Postup
 
 ### 1. Zkopírujte si projekt z GitHubu
-
-   ```bash
-   git clone https://github.com/uzivatel/jmeno-repo.git
-   ```
+```
+git clone https://github.com/uzivatel/jmeno-repo.git
+```
 
 ### 2. Otevřete projekt ve vašem editoru
 
-  #### VS Code
+#### VS Code
+```
+cd jmeno-repo
+code .
+```
 
-    ```bash
-    cd jmeno-repo
-    code .
-    ```
+#### V terminálu (VIM)
+```
+cd jmeno-repo
+vim .
+```
 
-  #### V terminálu (VIM)
-
-    ```bash
-    cd jmeno-repo
-    vim .
-    ```
 ### 3. Příprava workflow souboru
 
-  1. **V kořenovém adresáři repozitáře** vytvořte složku `.github` (pokud ještě neexistuje).  
-  2. **Uvnitř `.github`** vytvořte podsložku `workflows`.  
-  3. **Do složky `workflows`** vytvořte soubor `ci.yaml` (nebo jiný název s příponou `.yml`/`.yaml`).
+1. **V kořenovém adresáři repozitáře** vytvořte složku `.github` (pokud ještě neexistuje).  
+2. **Uvnitř `.github`** vytvořte podsložku `workflows`.  
+3. **Do složky `workflows`** vytvořte soubor `ci.yaml` (nebo jiný název s příponou `.yml`/`.yaml`).
 
-   ```
-   jmeno-repo/
-   └── .github/
-       └── workflows/
-           └── ci.yaml
-   ```
+```
+jmeno-repo/
+└── .github/
+    └── workflows/
+        └── ci.yaml
+```
 
 ---
 
-6. **Pokračování: [Práce s YAML](Workflow-Guide)**
+### **Pokračování: [Práce s YAML](Workflow-Guide)**
