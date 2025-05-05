@@ -99,15 +99,6 @@ steps:
     uses: actions/setup-python@v4
     with:
       python-version: '3.11'
-
-  - name: Install dependencies
-    run: pip install -r requirements.txt
-
-  - name: Run linter
-    run: flake8 .
-
-  - name: Upload coverage report
-    uses: codecov/codecov-action@v3
 ```
 
 - **`uses:`** – reference na akci (repozitář/ACTION@verze).  
