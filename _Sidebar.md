@@ -1,7 +1,8 @@
 - [Home](Home)
-- **CI/CD**
+- **Příprava konfiguračního souboru**
   - [Příprava projektu](Setup-Project)
   - [Práce s YAML](Workflow-Guide)
+- **CI/CD**
   - [Automatizace integračních testů](Integration-Tests)
   - [Automatizace reportování testů](Test-Reporter)
 - **Cerit-SC**
